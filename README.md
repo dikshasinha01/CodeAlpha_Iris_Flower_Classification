@@ -142,8 +142,18 @@ streamlit run app.py
 ```bash id="6lcn9s"
 CodeAlpha_Iris_Flower_Classification/
 │
+├── outputs/
+│   ├── confusion_matrix.png
+│   ├── feature_correlation_heatmap.png
+│   ├── pair_plot_visualization.png
+│   ├── predictive_visualization.png
+│   └── species_distribution.png
+│
 ├── app.py
 ├── iris_classification.py
+├── iris.csv
+├── dataset_descsv.csv
+├── dataset_rc.csv
 ├── README.md
 ├── requirements.txt
 ```
