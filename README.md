@@ -29,12 +29,12 @@ The main objectives of this project are:
 
 The Iris dataset contains 150 flower samples with 4 important input features.
 
-| Feature      | Description           |
-| ------------ | --------------------- |
+| Feature | Description |
+|---|---|
 | Sepal Length | Length of sepal in cm |
-| Sepal Width  | Width of sepal in cm  |
+| Sepal Width | Width of sepal in cm |
 | Petal Length | Length of petal in cm |
-| Petal Width  | Width of petal in cm  |
+| Petal Width | Width of petal in cm |
 
 ### 🌼 Target Classes
 
@@ -71,19 +71,28 @@ The following ML models were trained and compared:
 # 📊 Project Workflow
 
 1️⃣ Data Loading & Exploration
+
 2️⃣ Data Cleaning & Preprocessing
+
 3️⃣ Feature Selection
+
 4️⃣ Data Visualization
+
 5️⃣ Train-Test Split
+
 6️⃣ Model Training
+
 7️⃣ Model Evaluation
+
 8️⃣ Accuracy Comparison
+
 9️⃣ Confusion Matrix Analysis
+
 🔟 Streamlit Dashboard Development
 
 ---
 
-# 📈 Results
+# 📈 Model Performance & Results
 
 - The models achieved high accuracy because of the clean dataset.
 - Random Forest and SVM provided strong performance.
@@ -97,14 +106,23 @@ The following ML models were trained and compared:
 The web application includes:
 
 ✅ Interactive sliders for flower measurements
+
 ✅ Real-time flower prediction
+
 ✅ Dataset preview
+
 ✅ Pairplot visualization
+
 ✅ Feature correlation heatmap
+
 ✅ Species distribution graph
+
 ✅ Model accuracy display
+
 ✅ Confusion matrix visualization
+
 ✅ Predictive visualization
+
 ✅ Clean and responsive UI
 
 ---
@@ -113,25 +131,25 @@ The web application includes:
 
 ## 1️⃣ Clone Repository
 
-```bash id="tlmjlwm"
+```bash
 git clone https://github.com/dikshasinha01/CodeAlpha_Iris_Flower_Classification.git
 ```
 
 ## 2️⃣ Open Project Folder
 
-```bash id="o4abk7"
+```bash
 cd CodeAlpha_Iris_Flower_Classification
 ```
 
 ## 3️⃣ Install Required Libraries
 
-```bash id="dnl0xq"
+```bash
 pip install -r requirements.txt
 ```
 
 ## 4️⃣ Run Streamlit Application
 
-```bash id="hl2vhk"
+```bash
 streamlit run app.py
 ```
 
@@ -139,7 +157,7 @@ streamlit run app.py
 
 # 📁 Project Structure
 
-```bash id="6lcn9s"
+```bash
 CodeAlpha_Iris_Flower_Classification/
 │
 ├── outputs/
@@ -189,4 +207,4 @@ This project helped me understand:
 
 B.Tech CSE Student
 
-Data Science Internship Project
+Internship Project - Data Science 
