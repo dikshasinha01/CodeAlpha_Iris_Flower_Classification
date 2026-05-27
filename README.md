@@ -53,6 +53,7 @@ The Iris dataset contains 150 flower samples with 4 important input features.
 - Seaborn
 - Scikit-learn
 - Streamlit
+- Joblib
 
 ---
 
@@ -163,18 +164,43 @@ CodeAlpha_Iris_Flower_Classification/
 ├── outputs/
 │   ├── confusion_matrix.png
 │   ├── feature_correlation_heatmap.png
-│   ├── pair_plot_visualization.png
 │   ├── predictive_visualization.png
 │   └── species_distribution.png
 │
 ├── app.py
 ├── iris_classification.py
 ├── iris.csv
-├── dataset_descsv.csv
+├── dataset_des.csv
 ├── dataset_rc.csv
 ├── README.md
 ├── requirements.txt
 ```
+
+---
+
+# 📷 Project Screenshots
+
+## 📉 Confusion Matrix
+
+![Confusion Matrix](outputs/confusion_matrix.png)
+
+---
+
+## 🔥 Feature Correlation Heatmap
+
+![Heatmap](outputs/feature_correlation_heatmap.png)
+
+---
+
+## 📈 Predictive Visualization
+
+![Predictive Visualization](outputs/predictive_visualization.png)
+
+---
+
+## 🌸 Species Distribution
+
+![Species Distribution](outputs/species_distribution.png)
 
 ---
 
@@ -207,4 +233,4 @@ This project helped me understand:
 
 B.Tech CSE Student
 
-Internship Project - Data Science 
+Internship Project - Data Science
